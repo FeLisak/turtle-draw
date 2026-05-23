@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# ROS 2 (gerado pelo colcon build local)
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Output gerado (manter a pasta, ignorar o conteúdo)
+output/*
+!output/.gitkeep
+
+# macOS
+.DS_Store
